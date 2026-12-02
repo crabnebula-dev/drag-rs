@@ -3,12 +3,9 @@
 // SPDX-License-Identifier: MIT
 
 use crate::{CursorPosition, DragItem, DragMode, DragResult, Error, Image, Options};
-use gdkx11::{
-    gdk,
-    glib::{ObjectExt, Propagation, SignalHandlerId},
-};
 use gtk::{
-    gdk_pixbuf,
+    gdk, gdk_pixbuf,
+    glib::{prelude::ObjectExt, Propagation, SignalHandlerId},
     prelude::{
         DeviceExt, DragContextExtManual, PixbufLoaderExt, SeatExt, WidgetExt, WidgetExtManual,
     },
