@@ -128,9 +128,21 @@ pub async fn start_drag<R: Runtime>(
     };
 
     app.run_on_main_thread(move || {
-        #[cfg(target_os = "linux")]
+        #[cfg(any(
+            target_os = "linux",
+            target_os = "dragonfly",
+            target_os = "freebsd",
+            target_os = "netbsd",
+            target_os = "openbsd"
+        ))]
         let raw_window = window.gtk_window();
-        #[cfg(not(target_os = "linux"))]
+        #[cfg(not(any(
+            target_os = "linux",
+            target_os = "dragonfly",
+            target_os = "freebsd",
+            target_os = "netbsd",
+            target_os = "openbsd"
+        )))]
         let raw_window = tauri::Result::Ok(window.clone());
 
         let r = match raw_window {
