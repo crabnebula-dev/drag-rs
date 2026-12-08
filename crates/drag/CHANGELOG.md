@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.2.0]
+
+- [`af41fdd`](https://github.com/crabnebula-dev/drag-rs/commit/af41fddf5661ba26068929f6cb5c7401f0ade0f1) ([#99](https://github.com/crabnebula-dev/drag-rs/pull/99) by [@mwo-dk](https://github.com/crabnebula-dev/drag-rs/../../mwo-dk)) Build on FreeBSD, DragonFly BSD, NetBSD and OpenBSD: the GTK backend, which `Cargo.toml` already pulls in for those targets, is now also selected for them.
+- [`93c3b7f`](https://github.com/crabnebula-dev/drag-rs/commit/93c3b7f5bbf9a2ce2a6a0233ea20fc4905125b1f) ([#104](https://github.com/crabnebula-dev/drag-rs/pull/104) by [@armaxri](https://github.com/crabnebula-dev/drag-rs/../../armaxri)) Fix drags never dropping on Linux by passing the mouse button number instead of `GDK_BUTTON1_MASK` to `drag_begin_with_coordinates`.
+- [`27a96eb`](https://github.com/crabnebula-dev/drag-rs/commit/27a96ebe53cc60e1717c0e5f1e4c8f73133f30c9) ([#110](https://github.com/crabnebula-dev/drag-rs/pull/110) by [@idominikosgr](https://github.com/crabnebula-dev/drag-rs/../../idominikosgr)) Update to gtk 0.19 and Tauri 2.13. Tauri 2.13 (tao 0.38, wry 0.58) is built on gtk-rs 0.19, and `gtk-sys` allows only one version per build, so the gtk 0.18 dependency prevented using these crates with Tauri 2.13. On Linux, `drag::start_drag` now takes a gtk 0.19 `gtk::ApplicationWindow`.
+
 ## \[2.1.1]
 
 - [`1585483`](https://github.com/crabnebula-dev/drag-rs/commit/15854834ee1d77ae8c0b2078d66e807ad22675b5) ([#75](https://github.com/crabnebula-dev/drag-rs/pull/75) by [@Cristian-Vogel](https://github.com/crabnebula-dev/drag-rs/../../Cristian-Vogel)) Migrated from `objc` to `objc2`. **Breaking Change:** Removed macOS-specific `impl objc::Encode for DragMode` implementation.
