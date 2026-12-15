@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.2.0]
+
+- [`27a96eb`](https://github.com/crabnebula-dev/drag-rs/commit/27a96ebe53cc60e1717c0e5f1e4c8f73133f30c9) ([#110](https://github.com/crabnebula-dev/drag-rs/pull/110) by [@idominikosgr](https://github.com/crabnebula-dev/drag-rs/../../idominikosgr)) Update to gtk 0.19 and Tauri 2.13. Tauri 2.13 (tao 0.38, wry 0.58) is built on gtk-rs 0.19, and `gtk-sys` allows only one version per build, so the gtk 0.18 dependency prevented using these crates with Tauri 2.13. On Linux, `drag::start_drag` now takes a gtk 0.19 `gtk::ApplicationWindow`.
+
+### Dependencies
+
+- Upgraded to `drag@2.2.0`
+
 ## \[2.1.1]
 
 - [`542e030`](https://github.com/crabnebula-dev/drag-rs/commit/542e030b7c0e0cc8e74e1501bf82edbefe02349a) ([#81](https://github.com/crabnebula-dev/drag-rs/pull/81) by [@lucasfernog-crabnebula](https://github.com/crabnebula-dev/drag-rs/../../lucasfernog-crabnebula)) Do not enable tauri default features.
